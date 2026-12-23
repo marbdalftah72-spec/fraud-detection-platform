@@ -11,7 +11,7 @@ No external dependencies. No network calls. Deterministic and testable.
 ## Quick start
 
 ```bash
-cd project23-fraud-detection-platform
+cd fraud-detection-platform
 python3 -m fraud_detection.cli demo
 python3 -m fraud_detection.cli score --amount 9500 --country EG --home-country US --hour 3
 python3 -m fraud_detection.cli report --demo
